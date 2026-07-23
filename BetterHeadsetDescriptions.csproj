@@ -7,7 +7,7 @@
   </PropertyGroup>
 
   <Target Name="PostBuild" AfterTargets="PostBuildEvent">
-    <Exec Command="copy &quot;$(TargetPath)&quot; &quot;$(ProjectDir)\..\..\SPT\user\mods\Better Headset Descriptions\$(TargetFileName)&quot;" />
+    <Exec Command="copy &quot;$(TargetPath)&quot; &quot;$(ProjectDir)\..\..\SPT\user\mods\Better Headset Descriptions\$(TargetFileName)&quot;&#xD;&#xA;copy &quot;$(TargetPath)&quot; &quot;$(ProjectDir)\Better Headset Descriptions\$(TargetFileName)&quot;&#xD;&#xA;xcopy &quot;$(ProjectDir)\Better Headset Descriptions\headset-config.json&quot; &quot;$(ProjectDir)\..\..\SPT\user\mods\Better Headset Descriptions\&quot; /Y /I" />
   </Target>
 <ItemGroup>
 	<PackageReference Include="SPTarkov.Common" Version="4.0.13" />
